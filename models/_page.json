@@ -20,7 +20,7 @@
           "valueType": "string",
           "name": "keywords",
           "multi": true,
-          "label": "Keywords"
+          "label": "Keywords test"
         },
         {
           "component": "aem-tag",
